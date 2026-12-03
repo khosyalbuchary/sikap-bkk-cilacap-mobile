@@ -1,0 +1,30 @@
+name: bkk_cilacap_mobile
+description: "Sistem Informasi Skrining Penyakit Menular (TB & HIV) Terintegrasi pada Balai Kekarantinaan Kesehatan Cilacap"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  go_router: ^18.1.5
+  dio: ^5.11.1
+  flutter_secure_storage: ^11.2.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.5.0
+  flutter_dotenv: ^6.0.2
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
